@@ -12,3 +12,18 @@
 
 ### Implementation of Stack
 #### Properties of Stack
+* storage - that stores actual data for each instance of stack
+* size - tell how many times data added to that instance of stack
+
+```
+function Stack () {
+  this._size = 0;
+  this._storage = {};
+}
+```
+
+#### Method of Stack
+##### push(data) - Shares among all the instances of stack
+* Everytime data added, increase the size with 1
+* Everytime data added, retain its order
+
