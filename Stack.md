@@ -27,3 +27,52 @@ function Stack () {
 * Everytime data added, increase the size with 1
 * Everytime data added, retain its order
 
+```
+Stack.prototype.push = function(data) {
+  var size = this._size;
+  this._storage[size] = data;
+}
+```
+
+##### pop() - removal of data from stack instances
+
+```
+Stack.prototype.pop = function() {
+  var size = this._size,
+      deletedData;
+  if(size){
+    deletedData = this._storage[size];
+    delete this._storage[size];
+    this.size--;
+    return deletedData;
+  }
+}
+```
+
+
+### Complete Code
+```
+function Stack() {
+    this._size = 0;
+    this._storage = {};
+}
+ 
+Stack.prototype.push = function(data) {
+    var size = ++this._size;
+    this._storage[size] = data;
+};
+ 
+Stack.prototype.pop = function() {
+    var size = this._size,
+        deletedData;
+ 
+    if (size) {
+        deletedData = this._storage[size];
+ 
+        delete this._storage[size];
+        this._size--;
+ 
+        return deletedData;
+    }
+};
+```
