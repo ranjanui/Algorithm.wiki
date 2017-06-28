@@ -75,4 +75,8 @@ Stack.prototype.pop = function() {
         return deletedData;
     }
 };
+
+Stack.prototype.size = function() {
+  return this._size;
+};
 ```
