@@ -129,3 +129,10 @@ function selectionSort(array) {
 
 console.log(selectionSort(array)); // => [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
 ```
+
+
+## Heap
+* Heap can be implemented using Binary tree or 3-ary tree... nary tree
+* Heap is an almost complete binary tree. (first fill level from left to right then moved to next level)
+* Max heap - at every level, root should always be maximum
+* Min Heap - At every level, root should always be minimum 
