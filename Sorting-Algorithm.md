@@ -83,6 +83,11 @@ console.log(bubbleSort(array.slice())); // => [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
 * array.slice() return selected new array object of selected element
 
 
+## Insertion Sort
+* Similar to sorting card
+* 
+
+
 ## Selection Sort
 * The Selection sort algorithm divides the input list into two parts: the sublist of items already sorted and the sublist of items remaining to be sorted that occupy the rest of the list. 
 * Initially, the sorted sublist is empty and the unsorted sublist is the entire input list. 
